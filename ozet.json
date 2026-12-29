@@ -1,16 +1,16 @@
 {
-  "guncelleme": "28.12.2026 19:22",
+  "guncelleme": "29.12.2026 03:59",
   "piyasa_acik": true,
   "piyasa_durum": "Küresel Piyasa Açık • Canlı",
-  "guncel_tl": 5986.72,
-  "ons_usd": 3605.8,
-  "dolar_tl": 51.64,
-  "tahmin_1s_tl": 5973.89,
-  "degisim_1s_yuzde": -0.21,
-  "tahmin_60g_tl": 5904.2,
-  "degisim_60g_yuzde": -1.38,
-  "test_sayisi": 79,
-  "ort_basari": 99.13,
+  "guncel_tl": 6006.27,
+  "ons_usd": 3616.4,
+  "dolar_tl": 51.66,
+  "tahmin_1s_tl": 5986.16,
+  "degisim_1s_yuzde": -0.33,
+  "tahmin_60g_tl": 5905.5,
+  "degisim_60g_yuzde": -1.68,
+  "test_sayisi": 80,
+  "ort_basari": 99.14,
   "yon_isabet": 36,
   "grafik_60g": [
     {
@@ -251,10 +251,19 @@
     },
     {
       "t": "28.12",
-      "f": 5986.72
+      "f": 6006.27
     }
   ],
   "son_testler": [
+    {
+      "Saat": "2026-12-28 19:00",
+      "Baslangic_TL": "5986.72",
+      "Saatlik_Tahmin_TL": "5973.89",
+      "Sonraki_Gercek_TL": 6006.27,
+      "Hata_TL": 32.38,
+      "Basari_Yuzde": 99.46,
+      "Yon_Isabet": 0.0
+    },
     {
       "Saat": "2026-12-28 09:00",
       "Baslangic_TL": "6007.1",
@@ -515,15 +524,6 @@
       "Hata_TL": 80.5,
       "Basari_Yuzde": 98.68,
       "Yon_Isabet": 0.0
-    },
-    {
-      "Saat": "2026-12-16 15:00",
-      "Baslangic_TL": "6058.97",
-      "Saatlik_Tahmin_TL": "6068.7",
-      "Sonraki_Gercek_TL": 6064.11,
-      "Hata_TL": 4.59,
-      "Basari_Yuzde": 99.92,
-      "Yon_Isabet": 1.0
     }
   ]
 }
